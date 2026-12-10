@@ -1,0 +1,10 @@
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+
+[theme]
+primaryColor = "#00a86b"
+backgroundColor = "#f8faf9"
+secondaryBackgroundColor = "#eef4f1"
+textColor = "#17201c"
