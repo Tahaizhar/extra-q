@@ -1,5 +1,7 @@
 # Motion Tracker
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Tahaizhar/extra-q?quickstart=1)
+
 A deployable home camera vision dashboard built with Streamlit and OpenCV.
 
 ## Run locally
@@ -62,3 +64,8 @@ The online app uses each visitor's browser camera through Streamlit camera input
 ## Hand-tracking versions
 
 `versions/` holds the stand-alone hand-tracking scripts (`handtrack.py`, `handtrack_v4.py`, `handtrack_v5.py`) and `setup.sh` to install their dependencies.
+
+
+## Run it in the browser
+
+Click **Open in GitHub Codespaces** at the top. The app installs and starts by itself and opens in a new tab (port 8501). Allow camera access in the browser.
